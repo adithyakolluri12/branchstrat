@@ -15,7 +15,7 @@ import com.example.myapplication.ui.theme.MyApplicationTheme
 /* ela des ela sobe no baile e pressao mina linda perigosa rouba me coracao vai quicando
 @ND EDIT I HAte ela des ela sobe
 
-this is forced by uncleman
+skibidi uncleman!!!!
 
 */
 class MainActivity : ComponentActivity() {
